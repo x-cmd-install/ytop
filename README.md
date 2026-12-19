@@ -38,7 +38,7 @@ Total: **2,282** lines of code across **28** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,152 · **Forks**: 85 · **Open issues**: 86 · **Contributors**: 12
+- **Stars**: 2,151 · **Forks**: 85 · **Open issues**: 86 · **Contributors**: 12
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **2,282** lines of code across **28** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-19 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-19 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-21 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-23 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-28 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-19 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-20 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-20 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-22 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-24 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-29 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for ytop lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:59:19Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T06:18:49Z._
